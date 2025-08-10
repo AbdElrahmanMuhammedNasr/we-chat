@@ -1,0 +1,9 @@
+package org.example.wechat.config.beans;
+
+public class BeanFactory {
+
+    @Bean
+    public ObjectMapper objectMapper() {
+        return new ObjectMapper();
+    }
+}
